@@ -90,7 +90,7 @@ Passionate about web development, UI/UX, and creating immersive experiences. Als
       </td>
 <!-- Next.js -->
       <td>
-  <img src="https://camo.githubusercontent.com/77adf5f52c8ec6ef1ebdd7008fed216c006cb190941c7f379f6b9b8c212bdeef/68747470733a2f2f6173736574732e76657263656c2e636f6d2f696d6167652f75706c6f61642f76313636323133303535392f6e6578746a732f49636f6e5f6461726b5f6261636b67726f756e642e706e67" alt="next.js" width="80"/>
+  <img src="https://camo.githubusercontent.com/718a6bea4934f05f19fe31f505235ebb6ed8ca7c7b5c0c66002a50857fc9d567/68747470733a2f2f6173736574732e76657263656c2e636f6d2f696d6167652f75706c6f61642f76313636323133303535392f6e6578746a732f49636f6e5f6c696768745f6261636b67726f756e642e706e67" alt="next.js" width="80"/>
       </td>
 <!-- express.js -->
       <td>
