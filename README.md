@@ -68,18 +68,12 @@ Passionate about web development, UI/UX, and creating immersive experiences. Als
 <hr>
 
 <div align="center">
-<!-- GitHub Streak -->
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=alirezaabbasi-dev" alt="GitHub Streak" />
-<!-- Kiyan's GitHub stats -->
-  <img src="https://github-readme-stats.vercel.app/api?username=alirezaabbasi-dev" alt="Kiyan's GitHub stats" />
-<!-- Top Langs -->
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=alirezaabbasi-dev&layout=donut-vertical)](https://github.com/alirezaabbasi-dev)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=alirezaabbasi-dev&rank_icon=github&show_icons=true&include_all_commits=true&theme=dark_github)](https://github-stats-extended.vercel.app/api?username=alirezaabbasi-dev&rank_icon=github&show_icons=true&include_all_commits=true&theme=dark_github)
 
-<!-- repo KIUI -->
-
-[![KIUI Repo](https://github-readme-stats.vercel.app/api/pin/?username=alirezaabbasi-dev&repo=KIUI)](https://github.com/alirezaabbasi-dev/KIUI)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/pin?username=alirezaabbasi-dev&repo=alirezaabbasi-dev%2FKIUI&description_lines_count=2&theme=dark_github_repocard)](https://github.com/alirezaabbasi-dev/KIUI)
+  
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=alirezaabbasi-dev&hide_progress=true&langs_count=4&theme=dark_github)](https://github-stats-extended.vercel.app/api/top-langs?username=alirezaabbasi-dev&hide_progress=true&langs_count=4&theme=dark_github)
 
 </div>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=alirezaabbasi-dev&bg_color=111d2c&color=ffffff&line=d5d5d5&point=a76c6c&area=true&hide_border=true&hide_title=false" />
